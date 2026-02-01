@@ -1,0 +1,9 @@
+
+{
+  "name": "SEGEA Pro Mobile",
+  "description": "Suite mobile de gestion autoroutière pour SEGEA S.A., optimisée pour les interventions terrain et le suivi en temps réel.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
